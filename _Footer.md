@@ -5,6 +5,6 @@
 * [Design Documentation][Design Documentation]
 
 [home]: https://github.com/weightlift/wiki/Home
-[API Specification]: https://github.com/weightlift/wiki/API-Specification
-[Contribution Guide]: https://github.com/weightlift/wiki/Contribution-Guide
-[Design Documentation]: https://github.com/weightlift/wiki/Design-Documentation
+[API Specification]: https://github.com/482-932-csce-capstone-sp-2019/weightlift/wiki/API-Specification
+[Contribution Guide]: https://github.com/482-932-csce-capstone-sp-2019/weightlift/wiki/Contribution-Guide
+[Design Documentation]: https://github.com/482-932-csce-capstone-sp-2019/weightlift/wiki/Design-Documentation
