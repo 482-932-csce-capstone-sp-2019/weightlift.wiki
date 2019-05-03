@@ -19,8 +19,18 @@ Use this application if you would like an early prototype of a weight trainer bu
 * Android Phone with Bluetooth
 * Adafruit Inertial Measurement Unit, 1 per Raspberry Pi.
 
-## HOW-TO
+## HOW-TO - ANDROID  APP
 * Clone the repository
 * Load **only** the _SendDataBluetooth_ folder into Android Studio.
 * initiate the project.
+* Edit UUID to a custom unique UUID.
+* Change previous MAC address in _MainActivity.java_ to the address of your PI.
 * Modify files as needed and _enjoy_.
+
+## HOW-TO - PI  APP
+* Connect raspberry pi to network.
+* SSH into pi and git clone the repository.
+* ****Modify UUID in _Server.py_ to a unique UUID in the same format.****
+* In order to run, use only the _Server.py_ file. 
+* BNO.py contains the sensor readings, modify this file to directly interact with IMU.
+* Modify Server.Py to edit interaction with android application.
