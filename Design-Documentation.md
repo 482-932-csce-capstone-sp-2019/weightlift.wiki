@@ -1,5 +1,5 @@
 # Design Documentation
-[Imgur](https://i.imgur.com/WGIHlH8.png)
+![Imgur](https://i.imgur.com/WGIHlH8.png)
 
 ## Components
 1. Pants
