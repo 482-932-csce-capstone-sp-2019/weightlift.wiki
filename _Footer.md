@@ -1,8 +1,10 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [API Specification][API Specification]
+* [Contribution Guide][Contribution Guide]
+* [Design Documentation][Design Documentation]
 
 [home]: https://github.com/weightlift/wiki/Home
-[techdocs]: https://github.com/weightlift/wiki/API-Specification
-[usermanual]: https://github.com/weightlift/wiki/Contribution-Guide
+[API Specification]: https://github.com/weightlift/wiki/API-Specification
+[Contribution Guide]: https://github.com/weightlift/wiki/Contribution-Guide
+[Design Documentation]: https://github.com/weightlift/wiki/Design-Documentation
