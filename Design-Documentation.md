@@ -1,6 +1,6 @@
 # Design Documentation
-![Imgur](https://i.imgur.com/yTDPUf9.jpg)
-![IMU + PI](https://imgur.com/WGIHlH8)
+[Imgur](https://i.imgur.com/WGIHlH8.png)
+
 ## Components
 1. Pants
 2. Adafruit IMU
@@ -17,9 +17,6 @@ Once the user presses the start button on the phone application, a signal is sen
 
 * Squat Classification
 The classification occurs on-board the raspberry pi for the single pi implementation, in the future, classification is planned to occur on the android application.
-
 Once the squat is classified, the pi returns the result to the phone application which is listening continuously for a response from the server.
 
-
-
-![APPLICATION](https://imgur.com/yTDPUf9)
+![Imgur](https://i.imgur.com/yTDPUf9.jpg)
